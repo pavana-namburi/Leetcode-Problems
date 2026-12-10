@@ -47,6 +47,7 @@
 | [2213-longest-substring-of-one-repeating-character](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2256-minimum-average-difference](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2295-replace-elements-in-an-array](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2395-find-subarrays-with-equal-sum](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2395-find-subarrays-with-equal-sum/) | Easy |
@@ -119,6 +120,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2395-find-subarrays-with-equal-sum](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2395-find-subarrays-with-equal-sum/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -615,6 +617,7 @@
 | ------- | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
