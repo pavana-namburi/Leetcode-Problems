@@ -117,6 +117,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0169-majority-element](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0217-contains-duplicate/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -284,6 +285,7 @@
 | [0115-distinct-subsequences](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0115-distinct-subsequences/) | Hard |
 | [0125-valid-palindrome](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0125-valid-palindrome/) | Easy |
 | [0301-remove-invalid-parentheses](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0387-first-unique-character-in-a-string](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0392-is-subsequence/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
@@ -629,6 +631,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0169-majority-element/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0992-subarrays-with-k-different-integers](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/1748-sum-of-unique-elements/) | Easy |
@@ -663,6 +666,7 @@
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Monotonic Queue
