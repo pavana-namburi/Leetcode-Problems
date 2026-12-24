@@ -227,6 +227,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0002-add-two-numbers/) | Medium |
+| [0319-bulb-switcher](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0509-fibonacci-number](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0509-fibonacci-number/) | Easy |
@@ -817,4 +818,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0169-majority-element/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/pavana-namburi/Leetcode-Problems/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
